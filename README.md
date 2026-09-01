@@ -7,7 +7,7 @@ I enjoy building responsive, user-friendly web applications and turning ideas in
 
 <p>
 I'm currently developing my skills in both <strong>Frontend</strong> and <strong>Backend Development</strong>,
-with a focus on <strong>Vue.js, Laravel, PHP, MySQL, and Node.js</strong>.
+with a focus on <strong>Vue.js, react.js , Laravel, PHP, MySQL, and Node.js</strong>.
 </p>
 
 <p>
@@ -27,7 +27,7 @@ with a focus on <strong>Vue.js, Laravel, PHP, MySQL, and Node.js</strong>.
 <li>🎓 Computer Science student at Arab Open University.</li>
 <li>💻 Passionate about <strong>Full-Stack Web Development</strong>.</li>
 <li>🌱 Currently learning <strong>Node.js & Express.js</strong>.</li>
-<li>🚀 Experienced with <strong>Vue.js, Laravel, PHP, MySQL, JavaScript, HTML & CSS</strong>.</li>
+<li>🚀 Experienced with <strong>Vue.js, react.js , Laravel, PHP, MySQL, JavaScript, HTML & CSS</strong>.</li>
 <li>🎨 Interested in building clean, responsive and user-friendly interfaces.</li>
 <li>🔧 I enjoy turning ideas and designs into functional web applications.</li>
 <li>📚 Always learning new technologies and improving my development skills.</li>
